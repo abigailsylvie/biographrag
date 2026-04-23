@@ -1,0 +1,20 @@
+{"question": "What drugs treat Alzheimer's disease?", "gold_entities": ["donepezil", "memantine", "rivastigmine", "galantamine"]}
+{"question": "Which proteins are associated with Alzheimer's disease?", "gold_entities": ["amyloid precursor protein", "tau", "APOE", "presenilin"]}
+{"question": "What inhibits BACE1?", "gold_entities": ["verubecestat", "atabecestat", "lanabecestat"]}
+{"question": "What causes neuroinflammation in Alzheimer's disease?", "gold_entities": ["amyloid beta", "tau", "microglia", "cytokines"]}
+{"question": "Which genes are risk factors for Alzheimer's disease?", "gold_entities": ["APOE4", "TREM2", "CLU", "BIN1"]}
+{"question": "What targets amyloid plaques?", "gold_entities": ["lecanemab", "aducanumab", "donanemab"]}
+{"question": "What is the role of tau in neurodegeneration?", "gold_entities": ["tau", "neurofibrillary tangles", "microtubules"]}
+{"question": "Which drugs inhibit acetylcholinesterase?", "gold_entities": ["donepezil", "rivastigmine", "galantamine"]}
+{"question": "What proteins interact with amyloid beta?", "gold_entities": ["APOE", "clusterin", "complement receptor"]}
+{"question": "Where is the hippocampus affected in Alzheimer's disease?", "gold_entities": ["hippocampus", "entorhinal cortex", "memory"]}
+{"question": "What causes synaptic loss in Alzheimer's disease?", "gold_entities": ["amyloid beta oligomers", "tau", "glutamate"]}
+{"question": "Which biomarkers are used to diagnose Alzheimer's disease?", "gold_entities": ["amyloid PET", "tau PET", "CSF biomarkers"]}
+{"question": "What is the role of APOE4 in Alzheimer's disease?", "gold_entities": ["APOE4", "lipid metabolism", "amyloid clearance"]}
+{"question": "Which drugs are in clinical trials for Alzheimer's disease?", "gold_entities": ["lecanemab", "donanemab", "gantenerumab"]}
+{"question": "What are the symptoms of early Alzheimer's disease?", "gold_entities": ["memory loss", "cognitive decline", "confusion"]}
+{"question": "What is the relationship between diabetes and Alzheimer's disease?", "gold_entities": ["insulin resistance", "type 2 diabetes", "amyloid"]}
+{"question": "Which proteins form neurofibrillary tangles?", "gold_entities": ["tau", "phosphorylated tau"]}
+{"question": "What role does neuroinflammation play in Alzheimer's?", "gold_entities": ["microglia", "astrocytes", "TNF-alpha", "IL-6"]}
+{"question": "What is the amyloid cascade hypothesis?", "gold_entities": ["amyloid beta", "plaques", "neurodegeneration"]}
+{"question": "Which receptors does memantine target?", "gold_entities": ["NMDA receptor", "glutamate"]}

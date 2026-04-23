@@ -1,0 +1,106 @@
+{
+  "graphrag_f1": 0.0,
+  "vanilla_f1": 0.0,
+  "per_question": [
+    {
+      "question": "What drugs treat Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Which proteins are associated with Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What inhibits BACE1?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What causes neuroinflammation in Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Which genes are risk factors for Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What targets amyloid plaques?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What is the role of tau in neurodegeneration?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Which drugs inhibit acetylcholinesterase?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What proteins interact with amyloid beta?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Where is the hippocampus affected in Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What causes synaptic loss in Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Which biomarkers are used to diagnose Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What is the role of APOE4 in Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Which drugs are in clinical trials for Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What are the symptoms of early Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What is the relationship between diabetes and Alzheimer's disease?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Which proteins form neurofibrillary tangles?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What role does neuroinflammation play in Alzheimer's?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "What is the amyloid cascade hypothesis?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    },
+    {
+      "question": "Which receptors does memantine target?",
+      "graphrag": 0.0,
+      "vanilla": 0.0
+    }
+  ]
+}

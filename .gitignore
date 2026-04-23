@@ -1,0 +1,10 @@
+.env
+data/abstracts.jsonl
+data/triples.jsonl
+data/graph_export.json
+data/embeddings/
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+.venv/

@@ -1,0 +1,12 @@
+biopython
+neo4j
+networkx
+python-igraph
+leidenalg
+sentence-transformers
+faiss-cpu
+streamlit
+pyvis
+python-dotenv
+tqdm
+requests
